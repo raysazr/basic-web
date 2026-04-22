@@ -1,0 +1,72 @@
+.hme{
+    height: 500px;
+    margin-left: 1100px;
+    margin-top: 100px;
+    display: inline
+}
+body{
+    background-image: url(bg5.jpg);
+    height: 200px;
+      
+}
+.head{
+    font-size: 80px;
+    margin-left: 50px;
+    margin-top: 10px;
+    font-weight: 50px;
+    color: white;
+    font-family: cursive;
+    display: inline-block
+}
+.head1{
+    font-size: xx-large;
+    margin-left: 50px;
+    margin-top: 4000px;
+    font-weight: 10px;
+    color: white;
+    font-family: cursive;
+    display: inline-block
+
+}
+.hm1{
+    position: relative;
+    height: 200px;
+
+}
+.hm1 h1{
+    position: absolute;
+    margin-top: 300px;
+    margin-left: 50px;
+}
+.hm1 p {
+    position: absolute;
+    margin-top: 400px;
+    margin-left: 50px;
+}
+.hm1 button{
+    position: absolute;
+    margin-top: 500px;
+    margin-left: 100px;
+}
+p{
+    color: white;
+    font-size: large;
+}
+button{
+    background-color: #abb5b1;
+    color: rgb(147, 7, 7);
+    padding: 14px 20px;
+    margin: 18px 0;
+    border: 10px;
+    width: 100px;
+    border-radius: 10px;
+    margin-left: 100px;
+    margin-top: 480px;
+}
+.links{
+    margin-left: 1300px;
+    margin-top: -120px;
+    font-size: large;
+    
+    
+}

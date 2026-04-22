@@ -1,0 +1,59 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+input[type=text], input[type=password]{
+    width: 100%;
+  padding: 12px 20px;
+  margin: 8px 0;
+  display: inline-block;
+  border: 1px solid #ccc;
+  box-sizing: border-box;
+}
+.cred{
+    border-color: #04AA6D;
+    border-width: 10px;
+
+    width: 25%;
+    padding: 150px 210px;
+    margin: 600px    ;
+    margin-top: 200px;
+    margin-left: 600px;
+    display: inline-block;
+    border: 1px solid gray;
+    box-sizing: border-box;
+    background-color: greenyellow;
+}
+button{
+    background-color: #04AA6D;
+    color: white;
+    padding: 14px 20px;
+    margin: 18px 0;
+    border: none;
+    width: 100%;
+}
+.profile{
+    margin-left: 70px;
+    margin-bottom: 50px;
+    width: 100px;
+    height: 100px;
+    padding-left: 40px;
+    border-radius: 0px;
+    box-shadow: 20px;
+    border: 20px;
+    border-width: 10px;
+}
+.cred{
+padding: 40px;
+border-width: 10px;
+}
+body{
+    background-image: url(bg3.jpg);
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    
+}
+
+
+

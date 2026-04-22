@@ -1,0 +1,40 @@
+.searchbar {
+    width: 600px;
+    height: 50px;
+    border-radius: 20px;
+    border: none;
+    overflow: hidden;
+box-sizing: border-box;
+   
+margin-top: 0px;
+   margin-left: 520px;
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+
+}
+.search{
+    width: 550px;
+    height: 50px;
+    border-radius: 12px;
+    border: none;
+   
+    
+
+  
+}
+::placeholder{
+    padding: 40px;
+    font-size: large;
+    color: rgb(140, 143, 146);
+}
+.logo{
+  margin-top: 300px;
+
+    margin-left: 650px;
+}
+body{
+
+}
+
+/* .fa-solid fa-magnifying-glass{ */
+    /* z-index: 6 ; */
+/* } */

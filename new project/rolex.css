@@ -1,0 +1,10 @@
+
+.header {
+    position: relative;
+    z-index: 2;
+    width: var(--vw100, 100vw);
+    display: grid;
+    column-gap: var(--grid-gap);
+    grid-template-columns: ;
+    background-color: linear-gradient(90deg, #0b3e27, #197149);
+}

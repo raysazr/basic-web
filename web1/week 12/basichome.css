@@ -1,0 +1,17 @@
+:root {
+  --bg: #0b0120;
+  --primary: #7c3aed;
+  --secondary: #9333ea;
+  --text: #ffffff;
+  --card-bg: rgba(255, 255, 255, 0.05);
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+body {
+    background-color: radial-gradient(circle at top left, #2e026d, #0b0120);
+    color: var(--text);
+}

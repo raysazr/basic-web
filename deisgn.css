@@ -1,0 +1,60 @@
+body{
+    background-color: lightblue;
+}
+.head{
+color: aliceblueblack;
+font-size: 150px;
+font-weight: normal;
+/* font-family: Impact, sans-serif; */
+background-color: yellow;
+
+}
+button{
+width: 200px;
+height: 50px;
+color: aliceblue;
+background-color: goldenrodx;
+font-size: 25px;
+font-weight: lighter;
+border: none;
+border-radius: 0px;
+
+border-left-color:white  ;
+border-right-color: aqua;
+border-bottom-color: yellow;
+border-top-color: azure;
+border-top-left-radius: 50px;
+border-bottom-left-radius: 50px;
+
+
+}
+.abc{
+color: brown;
+font-weight: 20px;
+font-size: 30px;
+}
+.def{
+color: coral;
+font-size: 30px;
+}
+img{
+    width: 100px;
+    height: 100px;
+}
+.div1{
+    background-color: bisque;
+    padding: 50px;
+    margin: 20px;
+}
+.pic{
+    width: 200px;
+    background-color: aqua;
+    height: 300px;
+    padding-left: 40px;
+    border-radius: 30px;
+    box-shadow: 20px;
+    border: 20px;
+    border-width: 10px;
+}
+
+

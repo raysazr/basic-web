@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="javascript.css">
+</head>
+<body>
+   <img id="c" src="sky.jpg" width="300px" alt="">  
+   <br>
+   <button onclick="document.getElementById('c').src='111.avif'">aaa</button>
+   <button onclick="alert('noimage')">clickhere</button>
+   <br><br>
+   <br>
+   <br>
+   <img id="abc" src="OFFbulb.jpg" alt="">
+   <br>
+<button onclick="document.getElementById('abc').src='OFFbulb.jpg'">OffBulb</button>
+<button onclick="document.getElementById('abc').src='ONbulb.jpg'"> ONBulb</button>
+
+<br>
+<br>
+<br>
+<h1 id="head">hello</h1>
+<p id="hide"></p>
+<button onclick="nefuc() ">Change</button> 
+
+
+<!-- <button onclick="hide()">start</button> -->
+<script src="javascript.js"></script>
+<br>
+<br>
+<br>
+<img id="rah" class="def" src="sky.jpg" onclick="ghi()" alt="">
+<script>
+    function ghi(){
+        // document.getElementById('abc').className="def"
+        // document.getElementById('abc').classList.add("jkl")
+        document.getElementById('rah').classList.toggle('jkl')
+    }
+</script>
+
+
+
+</body>
+</html>

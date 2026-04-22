@@ -1,0 +1,117 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+.div1 {
+    width: 100%;
+    height: 1000px;
+    /* background-color: aliceblue ; */
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    background-image: url("bg.jpg");
+   
+}
+.d1 {
+    margin-top: 20px;
+    width: 22%;
+    height: 440px;
+text-align: center;
+    /* background-color:white; */
+    border-color: gray;
+   border-style: solid;
+   font-family:sans-serif !important; 
+
+   border-radius: 20px;
+   background-color: rgb(244, 242, 237);
+   position: relative;
+  
+   
+}
+.image{
+    height: 180px;
+    width: 300px;
+}
+.div1 .image {
+
+}
+h1{
+    font-size: x-large;
+    color: brown;
+}
+p{
+    font-size: large;
+    color:darkslateblue ;
+}
+.fa-heart {
+    position: absolute;
+    top: 10px;
+    left: 20px;
+    
+}
+
+
+/* }
+.d2 {
+background-color: white;
+    margin-top: 20px;
+    width: 22%;
+    height: 440px;
+    border-color: gray;
+border-style: solid;
+}
+.d3 {
+    margin-top: 20px;
+    width: 22%;
+    height: 440px;
+
+    background-color: white;
+    border-color: gray;
+    border-style: solid;
+}
+.d4 {
+    margin-top: 20px;
+    width: 22%;
+    height: 440px;
+   
+    background-color:  white;
+    border-color: gray;
+    border-style: solid;
+}
+.d5 {
+    margin-top: 20px;
+    width: 22%;
+    height: 440px;
+ 
+    background-color: white;
+    border-color: gray;
+    border-style: solid;
+}
+.d6 {
+    margin-top: 20px;
+    width: 22%;
+    height: 440px;
+   
+    background-color: white;
+    border-color: gray;
+    border-style: solid;
+    margin-bottom: 20px;
+}
+.d7 {
+    margin-top: 20px;
+    width: 22%;
+    height: 440px;
+    
+    background-color: white;
+    border-color: gray;
+    border-style: solid;
+}
+.d8 {
+    margin-top: 20px;
+    width: 22%;
+    height: 440px;
+    
+    background-color: white;
+    border-color: gray;
+    border-style: solid;
+} */

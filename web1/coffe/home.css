@@ -1,0 +1,630 @@
+*{
+    transition: all 2s          hn;
+}
+
+nav{
+    display: inline;
+/* padding: 3px; */
+/* padding-left: 20px; */
+justify-content: space-evenly;
+display: flex;
+
+}
+.main{
+    width: 100%;
+    height: 30%;
+    /* background-color: aqua; */
+    box-sizing: border-box;
+    
+}
+
+
+.img1 {
+    width: 60px;
+    height: 60px;
+}
+.content {
+    margin-top: 100px;
+    text-align: center;
+
+}
+.hdng{
+    font-family: 'Times New Roman', Times, serif !important;
+    font-weight: 300;
+    font-size: 80px;
+}
+.label{
+    font-size: 20px;
+}
+.content{
+    box-sizing: border-box;
+    /* background-color: aqua; */
+}
+.icon{
+    background-color: maroon;
+    height: 80px;
+    width: 300px;
+    color: white;
+    /* text-align: center; */
+    border-top-right-radius: 30px;
+    border-bottom-left-radius: 30px;
+    border: none;
+    font-size: 25px;
+    }
+    .box {
+        width: 100%;
+        /* height: 600px; */
+        margin: auto;
+        display: flex;
+        justify-content: space-evenly;
+        /* background-color: aqua; */
+        /* align-items: center; */
+    }
+    .box h1{
+        font-weight: 10px;
+        font-size: 60px;
+        text-align: center;
+
+    }
+    .box p {
+        font-size: x-large;
+        text-align: center;
+    }
+    .blank{
+        width: 100%;
+        height: 70PX;
+        /* background-color:aqua; */
+        }
+        .order{
+            text-align: center  ;
+        }
+        .order p{
+            font-size: xx-large;
+            color: gray;
+        }
+        .order h1{
+            font-weight: lighter;
+            font-size: 40px;
+            font-family: Georgia, 'Times New Roman', Times, serif !important;
+
+        }
+        .tabbar p{
+            margin-top: ;
+        font-size: large;
+            color: black;
+            box-sizing: border-box;
+            margin-bottom: -20px;
+            font-weight: lighter;
+            height: fit-content;
+            width: 130px;
+            background-color:whitesmoke;
+            border-radius: 20px;
+        }
+        .tabbar{
+           
+            display: flex;
+           display:inline-flex;
+           flex-wrap: wrap;
+            justify-content: space-evenly;
+            box-sizing: border-box;
+            background-color: lightgrey;
+            /* margin-top: 40px; */
+            height: 30px;
+            width: 500px;
+            border-radius: 30px;
+            
+        }
+        
+        
+        .products{
+            /* display: inline; */
+            display: flex;
+            /* flex-wrap: wrap; */
+            justify-content: space-evenly;
+            overflow: scroll;
+            width:100%;
+            scrollbar-width: 0%;
+            height: 650px;
+            width: 90%;
+            margin: auto;
+            /* border: solid; */
+        }
+        .p1{
+            width: 22%;
+            margin: 0 30px;
+            height: 650px;
+            /* border: solid gray; */
+            position: relative;
+            /* overflow: hidden; */
+            margin-top: 30px;
+
+
+        }
+        .pic {
+            width: 95%;
+            height: 300px;
+            /* border: solid black; */
+            overflow: hidden;
+            margin-left: 5px;
+            border-top-right-radius: 50px;
+            border-bottom-left-radius: 50px;
+            
+        }
+        .p1 .cfe{
+            width: 350px;
+            height: 300px;
+            overflow: hidden;
+        }
+        .p1 h1{
+            font-size: 30px;
+            text-align: left;
+            margin-left: 2px;
+        }
+    .p1 p{
+        font-size: x-large;
+        text-align: left;
+        margin-left: 25px;
+
+    }
+   .p1 span{
+    font-size: medium;
+   }
+    
+    .fa-star{
+        position: absolute;
+        top: 355px;
+        left: 1px;
+        color: rgb(128, 69, 7);
+    }
+    .p1 .dscrptn{
+        font-size: medium;
+    }
+    .blank{
+        width: 100%;
+        height: 40px;
+        /* background-color: aqua; */
+    }
+    .mainabout{
+        width: 100%;
+        height: 500px;
+        box-sizing: border-box;
+        /* display: inline; */
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-evenly;
+        /* background-color: aqua; */
+        /* overflow: hidden; */
+    }
+    .mainabout .aboutus{
+        width: 100%;
+        height: 100px;
+        /* background-color: yellow; */
+    }
+    .mainabout .detail{
+        width: 50%;
+        box-sizing: border-box;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-evenly;
+        height: 350px;
+        /* background-color: azure; */
+        /* margin-top: 30px; */
+
+    }
+    .mainabout .pic12{
+        width: 40%;
+        /* background-color: blue; */
+        height: 350px;
+        display: flex;
+        flex-wrap: wrap;
+        /* justify-content: space-around; */
+        
+
+    }
+    .head12{
+        text-align: center;
+        font-size: large;
+        font-weight: lighter;
+
+    }
+    .hed13{
+        text-align: center;
+        font-weight: lighter;
+        font-family: 'Times New Roman', Times, serif !important ;
+    }
+       .maind{
+        width: 100%;
+        height: 600px;
+        /* background-color: aqua; */
+        box-sizing: border-box;
+       } 
+       .detail{
+        box-sizing: border-box;
+        /* margin-top: 100px; */
+        width: 60%;
+        height: 500px;
+        text-align: justify;
+        /* background-color: aliceblue; */
+       }
+       .detail p{
+        text-align:justify;
+        /* margin-top: 30px; */
+        margin-left: 200px;
+        margin-right: 30px;
+
+       }
+       hr{
+        width: 80%;
+        
+       }
+       ul{
+        margin-left: 600px;
+       }
+       .abt1 {
+        height: 300px;
+        width: auto;
+        border-bottom-left-radius: 60px;
+        border-top-right-radius: 60px;
+        margin-top: 50px;
+        margin-right: 10px;
+        /* margin-left: 20px; */
+        /* padding: 20px; */
+       }
+       .abt{
+        height: 300px;
+        width: auto;
+        border-bottom-right-radius: 60px;
+        border-top-left-radius: 60px;
+        /* margin-top: 30px; */
+       }
+       .brdr{
+        width: 90%;
+        border-style:ridge;
+       }
+       .testimnl{
+        width: 100%;
+        height: 600px;
+        display: flex;
+        flex-wrap: wrap;
+        /* background-color: aqua; */
+        
+       }
+       .testimnl .heads{
+        width: 100%;
+        height: 100px;
+        text-align: center;
+        /* background-color: aliceblue; */
+       }
+       .testimnl .peoples{
+        width: 100%;
+        height: 450px;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-evenly;
+        position: relative;
+        /* border: solid; */
+       }
+       .testimnl .riviews{
+        width: 20%;
+        height: 430px;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-evenly;
+        position: relative;
+        /* border: solid; */
+        margin-top: 5px;
+        text-align: left;
+       }
+       .riviews .set{
+        width: 100%;
+        height: 110px;
+        /* background-color: blue; */
+        display: flex;
+        flex-wrap: wrap;
+        /* border: solid; */
+        box-sizing: border-box;
+        /* margin-right: -80px; */
+
+       }
+       .set .profil {
+        width: 40%;
+        width: 100px;
+        height: 100px;
+        border-radius: 50px;
+        /* border: solid; */
+        overflow: hidden;
+        /* background-color: beige; */
+    /* margin-left: -80px; */
+       }
+       .set .name{
+        width: 70%;
+        height: 100px;
+        /* background-color: antiquewhite; */
+        text-align: left;
+        margin-left: 100px;
+        margin-top: -100px;
+        
+       }
+       .name p{
+        margin-top: 20px;
+        margin-left: 20px;
+        font-family: 'Times New Roman', Times, serif;
+        font-size: 28px;
+       }
+       .set .fa-star {
+        position: absolute;
+        top: 45px;
+        left: 120px;
+        color: rgb(238, 136, 26);
+
+       }
+       /* .set .fa-star1 {
+        position: absolute;
+        top: 45px;
+        left: 140px;
+        color: rgb(238, 136, 26);
+       } */
+       .pic1{
+        width: 150x;
+        height: 120px;
+        margin-left: 5px ;
+       }
+       .pic112{
+        width: 90px;
+        height: 90px;
+       }
+       .pic113{
+        width: 95px;
+        height: 98px;
+       }
+       .buyers{
+        font-family: 'Times New Roman', Times, serif;
+       }
+       .heads p{
+        font-size: 20px;
+        margin-top: ;
+       }
+        .riviews p{
+            margin-top: -0px;
+        }
+        .blog{
+            width: 100%;
+            height: 750px;
+            box-sizing: border-box;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-evenly;
+            /* background-color: aqua; */
+            overflow: hidden;
+         }.blog .blogblank{
+            width: 100%;
+            height: 20px;
+            /* background-color: black;
+            box-sizing: border-box;  */
+        }
+        .blog .bloghead{
+            width: 100%;
+            height: 80px;
+            /* background-color: antiquewhite; */
+            text-align: center;
+            /* margin-top: -100px; */
+        }
+       .bloghead p{
+        font-size: larger;
+        color: gray;
+        margin-top: 10px;
+       }
+       .bloghead .mainhead{
+        font-size: 25px;
+        font-family: 'Times New Roman', Times, serif;
+        margin-top: -10px;
+        color: black;
+       }
+       .blog .blogcards{
+        width: 90%;
+        height: 400px;
+        display: flex;
+        flex-wrap: wrap;
+        box-sizing: border-box;
+        justify-content: space-evenly;
+        /* background-color: bisque; */
+        margin-left: 60px;
+        margin-top: 40px;
+        /* border: solid; */
+        overflow: hidden;
+
+       }
+       .blogcards .carddetails{
+        width: 20%;
+        height: 380px;
+        /* border: solid; */
+        box-sizing: border-box;
+        margin-top: 10px;
+        border-top-right-radius: 50px;
+        border-bottom-left-radius: 20px;
+        padding: 2px;
+        border: solid 1px gray;
+
+       }
+       .carddetails .cardpics{
+        width: 98%;
+        height: 200px;
+        /* border: solid; */
+        border-top-right-radius: 50px;
+        border-bottom-left-radius: 50px;
+        overflow: hidden;
+        margin-left: 5px;
+       }
+       .cardpics .cardpicsize{
+        width: 300px;
+        height: 200px;
+       }
+       .carddetails .cardmention{
+        width: 100%;
+        height: 30px;
+        /* border: solid; */
+       }
+       .cardmention p{
+        font-size: small;
+        margin-left: 10px;
+        
+       }
+       .carddetails p{
+        margin-top: 5px;
+       }
+    .blog .blogbutton{
+        width: 100%;
+        height: 70px;
+        /* background-color: beige; */
+        margin-top: 70px;
+        text-align: center;
+       }
+        .read{
+        background-color: maroon;
+        height: 70px;
+        width: 240px;
+        color: white;
+        /* text-align: center; */
+        border-top-right-radius: 30px;
+        border-bottom-left-radius: 30px;
+        border: none;
+        font-size: 25px;
+        font-family: 'Times New Roman', Times, serif;
+       }
+       .footer{
+        width: 100%;
+        height: 480px;
+        background-color:rgb(8, 27, 44);
+        display: flex;
+        
+        flex-wrap: wrap;
+        justify-content: space-evenly;
+        box-sizing: border-box;
+        color: white;
+        
+
+
+       }
+       .footer .blank{
+        width: 100%;
+        height: 50px;
+        background-color: rgb(8, 27, 44);
+       }
+       .footer .adrs{
+        width: 30%;
+        height: 400px;
+        box-sizing: border-box;
+        /* background-color: aliceblue; */
+        margin-top: 5px;
+       }
+       .adrs .adrsbrand{
+        width: 100%;
+        height: 80px;
+        display: flex;
+        flex-wrap: wrap;
+        /* background-color: aqua; */
+        padding: 10px;
+       }
+       .adrsbrand .adrslogo{
+        width: 15%;
+        height: 60px;
+        /* background-color: black; */
+       }
+       .adrslogo img{
+        width: 60px;
+        height: 60px;
+       }
+       .adrsbrand .adrshead{
+        width: 50%;
+        height: 60px;
+        /* background-color: brown; */
+
+       }
+       .footer .linksfooter{
+        width: 55%;
+        height: 300px;
+        display: flex;
+        justify-content: space-evenly;
+        box-sizing: border-box;
+        /* background-color: blanchedalmond; */
+        margin-top: 5px;
+       }
+       .quicklinks h1{
+        font-family: 'Times New Roman', Times, serif;
+        font-weight: 10px;
+       }
+       .footer .search{
+        width: 55%;
+        height: 80px ;
+        display: flex;
+        flex-wrap: wrap;
+        /* background-color: aquamarine; */
+       margin-left: 600px;
+       margin-top: -180px;
+       
+    }.search .subscribe{
+        width: 100%;
+        height: 40px;
+        /* background-color: black; */
+    }.subscribe p{
+        font-family: 'Times New Roman', Times, serif;
+        font-size: 25px;
+        margin-left: 60px;
+    }
+    .search .searchicon{
+        width: 100%;
+        height: 40px;
+        /* background-color:blue; */
+        display: flex;
+        flex-wrap: wrap;
+        margin-left: 50px;
+    }
+    .searchicon .searchbar{
+width: 800px;
+height: 40px;
+background-color: rgb(44, 62, 77) ;
+border-radius: 10px;
+border: none;
+overflow: hidden;
+box-sizing: border-box;
+
+    }.searchbar .search1{
+        width: 590px;
+        height: 40px;
+        background-color: rgb(44, 62, 77);
+
+    }.searchbar button {
+        border: none;
+        width: 200px;
+        height: 40px;
+        background-color: maroon;
+        color: white;
+        border-radius: 10px;
+    }::placeholder{
+
+        padding: 40px;
+        font-size: large;
+    }
+    .linksfooter .link{
+        width: 28%;
+        height: 300px;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-evenly;
+        box-sizing: border-box;
+        /* background-color: brown; */
+    }
+    .link .socialmedia{
+        width: 100%;
+        height: 70px;
+        /* background-color: aqua; */
+    }
+    .socialmediahead h1{
+        font-family: 'Times New Roman', Times, serif;
+
+    }
+    .link .icons{
+        width: 100%;
+        height: 70px;
+        background-color: black;
+    }
